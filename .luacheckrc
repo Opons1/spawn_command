@@ -1,0 +1,5 @@
+globals = {
+    "globals",
+    "core",
+    "vector"
+}
